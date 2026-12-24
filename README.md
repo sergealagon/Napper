@@ -15,6 +15,7 @@ Suspend Windows apps/games (and their child processes) so they stop using CPU/GP
 # Downsides
 - Windows only
 - You can't suspend to disk. This would take a lot of work ngl, you're probably better off using Hibernate option on Windows if you need this.
+- Won't probably work for games that have sensitive anti cheats / DRM / online
 
 # License
 MIT License.
